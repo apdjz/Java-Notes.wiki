@@ -1,6 +1,6 @@
 Trees
-`
-public class BinarySearchTree {
+
+`public class BinarySearchTree {
 	public static  Node root;
 	public BinarySearchTree(){
 		this.root = null;
